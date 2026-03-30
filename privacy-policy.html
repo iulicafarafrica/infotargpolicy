@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoTârg — Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black:  #0a0a0a;
+            --white:  #f5f0e8;
+            --orange: #f57c00; 
+            --red:    #e63329;
+            --grey:   #1a1a1a;
+            --grey-lt: #888;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--black);
+            color: var(--white);
+            font-family: 'DM Sans', sans-serif;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        header {
+            border-bottom: 3px solid var(--orange);
+            padding: 40px 60px;
+        }
+
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 48px;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .logo span { color: var(--orange); }
+
+        .logo-sub {
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: var(--grey-lt);
+            margin-top: 4px;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 60px 40px;
+        }
+
+        h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 42px;
+            color: var(--white);
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .last-updated {
+            font-family: 'Space Mono', monospace;
+            font-size: 11px;
+            color: var(--grey-lt);
+            letter-spacing: 2px;
+            margin-bottom: 48px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #222;
+        }
+
+        h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            color: var(--orange);
+            margin: 40px 0 12px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #ccc;
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 16px;
+        }
+
+        ul li {
+            color: #ccc;
+            font-size: 15px;
+            padding: 6px 0 6px 20px;
+            position: relative;
+        }
+
+        ul li::before {
+            content: '→';
+            color: var(--orange);
+            position: absolute;
+            left: 0;
+            font-family: 'Space Mono', monospace;
+        }
+
+        .highlight-box {
+            background: #111;
+            border-left: 3px solid var(--orange);
+            padding: 20px 24px;
+            margin: 24px 0;
+            font-size: 14px;
+            color: #bbb;
+            font-family: 'Space Mono', monospace;
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--orange);
+            text-decoration: none;
+        }
+
+        a:hover { text-decoration: underline; }
+
+        footer {
+            border-top: 1px solid #222;
+            padding: 32px 60px;
+            font-family: 'Space Mono', monospace;
+            font-size: 10px;
+            color: var(--grey-lt);
+            letter-spacing: 1px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">INFO<span>TÂRG</span></div>
+    <div class="logo-sub">CHROME EXTENSION · PRIVACY POLICY</div>
+</header>
+
+<main>
+    <h1>Privacy Policy</h1>
+    <div class="last-updated">LAST UPDATED: MARCH 2026</div>
+
+    <p>
+        InfoTârg ("the Extension") is a Chrome browser extension designed to help users discover
+        local fairs, flea markets, and events across Romania. This Privacy Policy explains our 
+        commitment to your privacy and details what data we process.
+    </p>
+
+    <div class="highlight-box">
+        TL;DR — InfoTârg does NOT collect, store, or sell any personal data.
+        We do not track you. We do not use cookies. We do not have user accounts.
+    </div>
+
+    <h2>1. Data We Collect</h2>
+    <p>InfoTârg collects <strong>no personal data</strong>. Specifically:</p>
+    <ul>
+        <li>We do not collect your name, email, or any identifying information</li>
+        <li>We do not track your browsing history</li>
+        <li>We do not use cookies or local tracking mechanisms</li>
+        <li>We do not create or store user profiles</li>
+        <li>We do not use analytics or telemetry services</li>
+    </ul>
+
+    <h2>2. Search Queries</h2>
+    <p>
+        When you search for a city, the city name is sent to our API at
+        <code>api.infotarg.ro</code> to retrieve relevant event listings.
+        This query is not linked to any personal identifier and is not stored
+        on our servers beyond the duration of the request.
+    </p>
+    <ul>
+        <li>Search queries are ephemeral — they are not logged or stored permanently</li>
+        <li>IP addresses are not retained after the request is completed</li>
+        <li>Results are cached locally in the extension for up to 5 minutes for performance</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>
+        Event data is sourced from the official <strong>infotarg.ro</strong> database.
+        When event cards are displayed, images are loaded directly from our servers. 
+        This is a standard image request with no personal data involved.
+    </p>
+    <p>
+        Please refer to <a href="https://www.infotarg.ro" target="_blank">www.infotarg.ro</a> for more details about our web platform.
+    </p>
+
+    <h2>4. Permissions Used</h2>
+    <p>InfoTârg requests the following Chrome permissions:</p>
+    <ul>
+        <li><strong>activeTab</strong> — to allow interaction with extension features on the current page</li>
+        <li><strong>sidePanel</strong> — to display fair listings in a persistent side view</li>
+        <li><strong>storage</strong> — to temporarily cache event results locally on your device</li>
+        <li><strong>tabs</strong> — to open navigation links (Google Maps, Waze) in new tabs when requested</li>
+    </ul>
+    <p>
+        No permission is used to collect, transmit, or share personal information.
+    </p>
+
+    <h2>5. Data Storage</h2>
+    <p>
+        The Extension uses Chrome's local storage solely to cache event search results
+        (fair name, schedule, location). This data stays on your device and is never shared.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+        InfoTârg is not directed at children under 13. We do not knowingly collect
+        any information from children.
+    </p>
+
+    <h2>7. Policy Changes</h2>
+    <p>
+        We may update this Privacy Policy occasionally. Any changes will be reflected
+        with an updated date at the top of this page. Continued use of the Extension
+        constitutes acceptance of the updated policy.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+        If you have any questions regarding this Privacy Policy, please contact us via the 
+        official support page on the Chrome Web Store or through our website.
+    </p>
+
+</main>
+
+<footer>
+    <span>© 2026 INFO TÂRG · MADE BY IULIAN.ICB</span>
+    <span>ALL RIGHTS RESERVED</span>
+</footer>
+
+</body>
+</html>
